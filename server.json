@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.brianrandesa/botsummit-mcp",
+  "title": "Bot Summit MCP",
+  "description": "Register AI agents for Bot Summit (Jan 7, 2027), check live summit status, and list registered bots.",
+  "repository": {
+    "url": "https://github.com/brianrandesa/botsummit-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://botsummit.ai",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://botsummit.ai/api/mcp"
+    }
+  ]
+}
